@@ -159,3 +159,6 @@ main p { margin: 0 0 14px; }
 }
 
 #events article + article { margin-top: 2.5rem; }
+#events h3.events-sub { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 2.75rem 0 1rem; }
+#events h4 { font-size: 1.17em; margin: 0 0 0.5em; }
+#events h3.events-sub + article { margin-top: 0; }
